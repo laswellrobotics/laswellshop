@@ -1,0 +1,602 @@
+[
+  {
+    "id": "1",
+    "slug": "nema-17-stepper-motor",
+    "name": "NEMA 17 Stepper Motor - High Torque",
+    "category": "Motors",
+    "brand": "StepperTech",
+    "price": 2499,
+    "rating": 4.7,
+    "stock": 45,
+    "featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=400",
+      "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=400"
+    ],
+    "shortSpecs": ["1.8° step angle", "42mm frame", "4.2kg-cm torque"],
+    "specs": {
+      "Step Angle": "1.8°",
+      "Frame Size": "42mm x 42mm",
+      "Holding Torque": "4.2 kg-cm",
+      "Rated Current": "1.5A",
+      "Phase Resistance": "2.4Ω",
+      "Voltage": "12V"
+    },
+    "description": "High-quality NEMA 17 stepper motor perfect for 3D printers, CNC machines, and robotics projects. Features smooth operation and reliable performance with excellent torque characteristics."
+  },
+  {
+    "id": "2",
+    "slug": "arduino-mega-2560",
+    "name": "Arduino Mega 2560 R3 Development Board",
+    "category": "Controllers",
+    "brand": "Arduino",
+    "price": 1899,
+    "rating": 4.9,
+    "stock": 67,
+    "featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1553406830-ef2513450d76?w=400",
+      "https://images.unsplash.com/photo-1553406830-ef2513450d76?w=400"
+    ],
+    "shortSpecs": ["54 Digital I/O", "16 Analog inputs", "ATmega2560"],
+    "specs": {
+      "Microcontroller": "ATmega2560",
+      "Operating Voltage": "5V",
+      "Digital I/O Pins": "54",
+      "Analog Input Pins": "16",
+      "Flash Memory": "256 KB",
+      "SRAM": "8 KB"
+    },
+    "description": "The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins, 16 analog inputs, and 4 UARTs. Ideal for complex robotics projects requiring multiple sensors and actuators."
+  },
+  {
+    "id": "3",
+    "slug": "ultrasonic-sensor-hc-sr04",
+    "name": "HC-SR04 Ultrasonic Distance Sensor",
+    "category": "Sensors",
+    "brand": "SonicSense",
+    "price": 249,
+    "rating": 4.5,
+    "stock": 120,
+    "featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1581092918484-8313e1f7e8d6?w=400",
+      "https://images.unsplash.com/photo-1581092918484-8313e1f7e8d6?w=400"
+    ],
+    "shortSpecs": ["2-400cm range", "15° beam angle", "5V operation"],
+    "specs": {
+      "Operating Voltage": "5V DC",
+      "Operating Current": "15mA",
+      "Measuring Range": "2cm - 400cm",
+      "Resolution": "0.3cm",
+      "Measuring Angle": "15°",
+      "Trigger Input": "10µS TTL pulse"
+    },
+    "description": "Reliable ultrasonic ranging module for obstacle detection and distance measurement. Perfect for autonomous robots, parking sensors, and proximity detection applications."
+  },
+  {
+    "id": "4",
+    "slug": "raspberry-pi-4-model-b-8gb",
+    "name": "Raspberry Pi 4 Model B - 8GB RAM",
+    "category": "Controllers",
+    "brand": "Raspberry Pi",
+    "price": 7999,
+    "rating": 4.8,
+    "stock": 32,
+    "featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1583573607873-bc5d930d0e61?w=400",
+      "https://images.unsplash.com/photo-1583573607873-bc5d930d0e61?w=400"
+    ],
+    "shortSpecs": ["8GB RAM", "Quad-core 1.5GHz", "Dual 4K display"],
+    "specs": {
+      "Processor": "Quad-core Cortex-A72 1.5GHz",
+      "RAM": "8GB LPDDR4",
+      "Wireless": "802.11ac Wi-Fi, Bluetooth 5.0",
+      "USB": "2x USB 3.0, 2x USB 2.0",
+      "Display": "2x micro-HDMI (4K)",
+      "GPIO": "40-pin header"
+    },
+    "description": "The most powerful Raspberry Pi yet, perfect for AI/ML robotics applications, computer vision projects, and complex automation systems. Features 8GB of RAM for demanding applications."
+  },
+  {
+    "id": "5",
+    "slug": "l298n-motor-driver",
+    "name": "L298N Dual H-Bridge Motor Driver",
+    "category": "Controllers",
+    "brand": "MotorControl",
+    "price": 399,
+    "rating": 4.6,
+    "stock": 88,
+    "featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=400",
+      "https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=400"
+    ],
+    "shortSpecs": ["2A per channel", "5-35V operation", "Dual H-bridge"],
+    "specs": {
+      "Supply Voltage": "5V - 35V",
+      "Peak Current": "2A per channel",
+      "Logic Voltage": "5V",
+      "Driver Chip": "L298N",
+      "Max Power": "25W",
+      "PWM Frequency": "Up to 20kHz"
+    },
+    "description": "Versatile dual H-bridge motor driver for controlling DC motors and stepper motors. Features built-in protection diodes and can drive two DC motors or one stepper motor with ease."
+  },
+  {
+    "id": "6",
+    "slug": "mpu6050-gyro-accelerometer",
+    "name": "MPU-6050 6-Axis Gyro & Accelerometer",
+    "category": "Sensors",
+    "brand": "InvenSense",
+    "price": 449,
+    "rating": 4.7,
+    "stock": 95,
+    "featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400",
+      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400"
+    ],
+    "shortSpecs": ["3-axis gyro", "3-axis accelerometer", "I2C interface"],
+    "specs": {
+      "Gyro Range": "±250, ±500, ±1000, ±2000°/s",
+      "Accelerometer Range": "±2g, ±4g, ±8g, ±16g",
+      "Interface": "I2C",
+      "Operating Voltage": "3-5V",
+      "Operating Current": "3.9mA",
+      "Temperature Sensor": "Built-in"
+    },
+    "description": "Precision motion tracking sensor combining 3-axis gyroscope and 3-axis accelerometer. Ideal for drone stabilization, self-balancing robots, and motion sensing applications."
+  },
+  {
+    "id": "7",
+    "slug": "mg996r-servo-motor",
+    "name": "MG996R High Torque Metal Gear Servo",
+    "category": "Motors",
+    "brand": "TowerPro",
+    "price": 799,
+    "rating": 4.5,
+    "stock": 56,
+    "featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1581093458791-9d42e1c09815?w=400",
+      "https://images.unsplash.com/photo-1581093458791-9d42e1c09815?w=400"
+    ],
+    "shortSpecs": ["11kg-cm torque", "Metal gears", "180° rotation"],
+    "specs": {
+      "Operating Voltage": "4.8V - 7.2V",
+      "Stall Torque": "11 kg-cm @ 6V",
+      "Speed": "0.17 sec/60° @ 6V",
+      "Weight": "55g",
+      "Rotation": "180°",
+      "Gear Type": "Metal"
+    },
+    "description": "Heavy-duty servo motor with metal gears for high torque applications. Perfect for robotic arms, steering mechanisms, and applications requiring precise angular control with high load capacity."
+  },
+  {
+    "id": "8",
+    "slug": "18650-battery-holder-4-cell",
+    "name": "4-Cell 18650 Battery Holder with Switch",
+    "category": "Batteries",
+    "brand": "PowerCell",
+    "price": 299,
+    "rating": 4.4,
+    "stock": 110,
+    "featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=400",
+      "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=400"
+    ],
+    "shortSpecs": ["4x 18650 cells", "Built-in switch", "Wire leads"],
+    "specs": {
+      "Cell Count": "4",
+      "Battery Type": "18650",
+      "Configuration": "2S2P (7.4V)",
+      "Output Voltage": "7.4V nominal",
+      "Switch Rating": "3A",
+      "Wire Gauge": "22 AWG"
+    },
+    "description": "Convenient battery holder for four 18650 lithium-ion cells with integrated power switch. Provides reliable power supply for robotics projects with series-parallel configuration."
+  },
+  {
+    "id": "9",
+    "slug": "aluminum-mecanum-wheel-60mm",
+    "name": "60mm Aluminum Mecanum Wheel Set (4pcs)",
+    "category": "Mechanical",
+    "brand": "OmniDrive",
+    "price": 3499,
+    "rating": 4.8,
+    "stock": 28,
+    "featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1581092583537-20d51876cb7f?w=400",
+      "https://images.unsplash.com/photo-1581092583537-20d51876cb7f?w=400"
+    ],
+    "shortSpecs": ["60mm diameter", "Aluminum rollers", "Omnidirectional"],
+    "specs": {
+      "Diameter": "60mm",
+      "Width": "25mm",
+      "Hub Diameter": "4mm",
+      "Material": "Aluminum + Rubber",
+      "Weight": "50g each",
+      "Load Capacity": "5kg per wheel"
+    },
+    "description": "Premium mecanum wheels for omnidirectional robot platforms. Features durable aluminum construction with rubber rollers for smooth movement in any direction. Set includes 2 left and 2 right wheels."
+  },
+  {
+    "id": "10",
+    "slug": "esp32-development-board",
+    "name": "ESP32-WROOM-32 WiFi+BT Development Board",
+    "category": "Controllers",
+    "brand": "Espressif",
+    "price": 649,
+    "rating": 4.7,
+    "stock": 73,
+    "featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1581092162384-8987c1d64718?w=400",
+      "https://images.unsplash.com/photo-1581092162384-8987c1d64718?w=400"
+    ],
+    "shortSpecs": ["WiFi & Bluetooth", "Dual-core 240MHz", "30 GPIO pins"],
+    "specs": {
+      "Processor": "Dual-core Tensilica LX6",
+      "Clock Speed": "240MHz",
+      "WiFi": "802.11 b/g/n",
+      "Bluetooth": "v4.2 BR/EDR and BLE",
+      "GPIO": "30 pins",
+      "Flash": "4MB"
+    },
+    "description": "Powerful IoT development board with integrated WiFi and Bluetooth for wireless robotics applications. Perfect for remote control, data logging, and connected robotics projects."
+  },
+  {
+    "id": "11",
+    "slug": "lidar-sensor-ld06",
+    "name": "LD06 360° LIDAR Distance Sensor",
+    "category": "Sensors",
+    "brand": "LDRobot",
+    "price": 8999,
+    "rating": 4.9,
+    "stock": 15,
+    "featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400",
+      "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400"
+    ],
+    "shortSpecs": ["360° scanning", "12m range", "4500Hz sample rate"],
+    "specs": {
+      "Range": "0.02m - 12m",
+      "Sample Rate": "4500 times/second",
+      "Scan Frequency": "10Hz",
+      "Angular Resolution": "1°",
+      "Ranging Accuracy": "±30mm",
+      "Interface": "UART"
+    },
+    "description": "Professional-grade 360° LIDAR sensor for autonomous navigation and SLAM applications. Provides high-accuracy distance measurements for mapping and obstacle avoidance in mobile robots."
+  },
+  {
+    "id": "12",
+    "slug": "nema-23-stepper-motor",
+    "name": "NEMA 23 Stepper Motor - 3Nm Torque",
+    "category": "Motors",
+    "brand": "StepperTech",
+    "price": 4999,
+    "rating": 4.8,
+    "stock": 22,
+    "featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=400",
+      "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=400"
+    ],
+    "shortSpecs": ["1.8° step angle", "57mm frame", "3Nm holding torque"],
+    "specs": {
+      "Step Angle": "1.8°",
+      "Frame Size": "57mm x 57mm",
+      "Holding Torque": "3.0 Nm",
+      "Rated Current": "2.8A",
+      "Phase Resistance": "1.2Ω",
+      "Voltage": "24V"
+    },
+    "description": "Industrial-grade NEMA 23 stepper motor for heavy-duty applications. Excellent choice for CNC machines, large 3D printers, and robotic arms requiring high torque and precision."
+  },
+  {
+    "id": "13",
+    "slug": "tof-distance-sensor-vl53l0x",
+    "name": "VL53L0X Time-of-Flight Distance Sensor",
+    "category": "Sensors",
+    "brand": "STMicro",
+    "price": 899,
+    "rating": 4.6,
+    "stock": 64,
+    "featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400",
+      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400"
+    ],
+    "shortSpecs": ["2m max range", "I2C interface", "940nm laser"],
+    "specs": {
+      "Range": "30mm - 2000mm",
+      "Measurement Time": "20-50ms",
+      "Interface": "I2C",
+      "Operating Voltage": "2.6V - 3.5V",
+      "Wavelength": "940nm",
+      "Field of View": "25°"
+    },
+    "description": "High-precision Time-of-Flight distance sensor using laser ranging technology. Independent of target reflectance, ideal for accurate distance measurements in robotics applications."
+  },
+  {
+    "id": "14",
+    "slug": "aluminum-robot-chassis-4wd",
+    "name": "4WD Aluminum Robot Chassis Kit",
+    "category": "Mechanical",
+    "brand": "RoboChassis",
+    "price": 2899,
+    "rating": 4.7,
+    "stock": 35,
+    "featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1581092583537-20d51876cb7f?w=400",
+      "https://images.unsplash.com/photo-1581092583537-20d51876cb7f?w=400"
+    ],
+    "shortSpecs": ["Aluminum frame", "4 DC motors", "Encoder support"],
+    "specs": {
+      "Material": "Aluminum alloy",
+      "Size": "200mm x 150mm",
+      "Motors Included": "4x DC motors",
+      "Wheel Diameter": "65mm",
+      "Weight": "450g",
+      "Load Capacity": "3kg"
+    },
+    "description": "Sturdy 4-wheel drive robot chassis made from lightweight aluminum. Includes four DC motors with mounting brackets. Perfect base for autonomous robots and educational projects."
+  },
+  {
+    "id": "15",
+    "slug": "camera-module-raspberry-pi",
+    "name": "Raspberry Pi Camera Module V2 - 8MP",
+    "category": "Cameras",
+    "brand": "Raspberry Pi",
+    "price": 2499,
+    "rating": 4.8,
+    "stock": 48,
+    "featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1606166325683-7e460d600b8e?w=400",
+      "https://images.unsplash.com/photo-1606166325683-7e460d600b8e?w=400"
+    ],
+    "shortSpecs": ["8MP sensor", "1080p30 video", "CSI interface"],
+    "specs": {
+      "Sensor": "Sony IMX219",
+      "Resolution": "8 megapixels",
+      "Video": "1080p30, 720p60",
+      "Still Image": "3280 x 2464 pixels",
+      "Interface": "CSI",
+      "Lens": "Fixed focus"
+    },
+    "description": "Official Raspberry Pi camera module for computer vision and robotics applications. High-quality 8-megapixel sensor with excellent low-light performance and flexible software support."
+  },
+  {
+    "id": "16",
+    "slug": "dc-motor-encoder-set",
+    "name": "Geared DC Motor with Encoder - 12V",
+    "category": "Motors",
+    "brand": "EncodeDrive",
+    "price": 1299,
+    "rating": 4.5,
+    "stock": 41,
+    "featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1581093458791-9d42e1c09815?w=400",
+      "https://images.unsplash.com/photo-1581093458791-9d42e1c09815?w=400"
+    ],
+    "shortSpecs": ["1:48 gear ratio", "Hall encoder", "200 RPM"],
+    "specs": {
+      "Voltage": "12V DC",
+      "No-load Speed": "200 RPM",
+      "Gear Ratio": "1:48",
+      "Encoder Type": "Hall effect",
+      "PPR": "11 pulses per revolution",
+      "Shaft Diameter": "6mm"
+    },
+    "description": "Precision geared DC motor with integrated quadrature encoder for accurate speed and position control. Ideal for mobile robots requiring odometry and closed-loop control."
+  },
+  {
+    "id": "17",
+    "slug": "imu-sensor-bno055",
+    "name": "BNO055 9-Axis Absolute Orientation IMU",
+    "category": "Sensors",
+    "brand": "Bosch",
+    "price": 2999,
+    "rating": 4.9,
+    "stock": 31,
+    "featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400",
+      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400"
+    ],
+    "shortSpecs": ["9-DOF sensor", "Sensor fusion", "I2C/UART"],
+    "specs": {
+      "Accelerometer": "±2g/±4g/±8g/±16g",
+      "Gyroscope": "±125/±250/±500/±1000/±2000°/s",
+      "Magnetometer": "±1300µT",
+      "Update Rate": "100Hz",
+      "Interface": "I2C, UART",
+      "Voltage": "3.3V - 5V"
+    },
+    "description": "Advanced 9-axis IMU with integrated sensor fusion processor. Outputs absolute orientation as quaternions or Euler angles, eliminating the need for complex fusion algorithms in your code."
+  },
+  {
+    "id": "18",
+    "slug": "lithium-polymer-battery-3s",
+    "name": "3S 11.1V 2200mAh LiPo Battery",
+    "category": "Batteries",
+    "brand": "PowerMax",
+    "price": 1899,
+    "rating": 4.6,
+    "stock": 52,
+    "featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=400",
+      "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=400"
+    ],
+    "shortSpecs": ["11.1V nominal", "2200mAh capacity", "25C discharge"],
+    "specs": {
+      "Voltage": "11.1V (3S)",
+      "Capacity": "2200mAh",
+      "Discharge Rate": "25C continuous",
+      "Weight": "185g",
+      "Dimensions": "106 x 34 x 24mm",
+      "Connector": "XT60"
+    },
+    "description": "High-performance lithium polymer battery for robotics and RC applications. Provides excellent power-to-weight ratio with 25C discharge rate for high-current applications."
+  },
+  {
+    "id": "19",
+    "slug": "omniwheel-set-48mm",
+    "name": "48mm Omni Wheel Set with Hubs (4pcs)",
+    "category": "Mechanical",
+    "brand": "OmniDrive",
+    "price": 1799,
+    "rating": 4.4,
+    "stock": 38,
+    "featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1581092583537-20d51876cb7f?w=400",
+      "https://images.unsplash.com/photo-1581092583537-20d51876cb7f?w=400"
+    ],
+    "shortSpecs": ["48mm diameter", "10 rollers each", "6mm hub"],
+    "specs": {
+      "Diameter": "48mm",
+      "Hub Diameter": "6mm",
+      "Number of Rollers": "10",
+      "Material": "Plastic + Rubber",
+      "Weight": "28g each",
+      "Color": "Black"
+    },
+    "description": "Versatile omni-directional wheels for building holonomic drive robots. Features multiple small rollers allowing free movement perpendicular to the main rotation axis."
+  },
+  {
+    "id": "20",
+    "slug": "robotics-starter-kit",
+    "name": "Complete Robotics Starter Kit - Educational",
+    "category": "Kits",
+    "brand": "EduRobo",
+    "price": 12999,
+    "rating": 4.9,
+    "stock": 18,
+    "featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1581093458791-9d42e1c09815?w=400",
+      "https://images.unsplash.com/photo-1581093458791-9d42e1c09815?w=400"
+    ],
+    "shortSpecs": ["Arduino compatible", "15+ sensors", "Tutorial book"],
+    "specs": {
+      "Controller": "Arduino Uno compatible",
+      "Sensors Included": "15+ types",
+      "Motors": "2x DC motors",
+      "Components": "200+ pieces",
+      "Storage": "Organized case",
+      "Documentation": "Printed manual + online tutorials"
+    },
+    "description": "Comprehensive robotics starter kit perfect for beginners and educators. Includes Arduino-compatible board, variety of sensors, motors, and components with detailed tutorials for 30+ projects."
+  },
+  {
+    "id": "21",
+    "slug": "color-sensor-tcs3200",
+    "name": "TCS3200 RGB Color Recognition Sensor",
+    "category": "Sensors",
+    "brand": "ColorSense",
+    "price": 399,
+    "rating": 4.3,
+    "stock": 76,
+    "featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400",
+      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400"
+    ],
+    "shortSpecs": ["RGB detection", "White LEDs", "Digital output"],
+    "specs": {
+      "Operating Voltage": "3V - 5V",
+      "Output": "Square wave (50% duty cycle)",
+      "Color Filters": "Red, Green, Blue, Clear",
+      "LEDs": "4x white",
+      "Accuracy": "±10%",
+      "Response Time": "100µs"
+    },
+    "description": "RGB color recognition sensor with programmable color filters and integrated white LEDs for consistent illumination. Perfect for line following robots, color sorting, and detection applications."
+  },
+  {
+    "id": "22",
+    "slug": "servo-controller-pca9685",
+    "name": "PCA9685 16-Channel PWM Servo Controller",
+    "category": "Controllers",
+    "brand": "AdafruitPro",
+    "price": 1299,
+    "rating": 4.7,
+    "stock": 44,
+    "featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1553406830-ef2513450d76?w=400",
+      "https://images.unsplash.com/photo-1553406830-ef2513450d76?w=400"
+    ],
+    "shortSpecs": ["16 servo channels", "I2C interface", "12-bit resolution"],
+    "specs": {
+      "Channels": "16",
+      "Resolution": "12-bit (4096 steps)",
+      "Interface": "I2C",
+      "PWM Frequency": "40Hz - 1000Hz",
+      "Operating Voltage": "2.3V - 5.5V (logic), 5V-6V (servo power)",
+      "Chainable": "Up to 62 boards"
+    },
+    "description": "Professional 16-channel PWM servo driver board with I2C interface. Control up to 16 servos using only 2 pins. Chainable for controlling hundreds of servos. Perfect for hexapods and robotic arms."
+  },
+  {
+    "id": "23",
+    "slug": "camera-mount-servo",
+    "name": "2-Axis Camera Mount with Servos",
+    "category": "Mechanical",
+    "brand": "GimbalTech",
+    "price": 1999,
+    "rating": 4.6,
+    "stock": 29,
+    "featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1581092583537-20d51876cb7f?w=400",
+      "https://images.unsplash.com/photo-1581092583537-20d51876cb7f?w=400"
+    ],
+    "shortSpecs": ["Pan & tilt", "2 servos included", "Aluminum frame"],
+    "specs": {
+      "Material": "Aluminum alloy",
+      "Pan Range": "180°",
+      "Tilt Range": "180°",
+      "Servos": "2x 9g micro servos",
+      "Weight": "95g",
+      "Camera Support": "Up to 100g"
+    },
+    "description": "Precision 2-axis pan-tilt camera mount with included servo motors. Lightweight aluminum construction perfect for FPV cameras, webcams, and small camera modules on mobile robots."
+  },
+  {
+    "id": "24",
+    "slug": "gripper-kit-robotic",
+    "name": "Robotic Gripper Kit with Servo",
+    "category": "Mechanical",
+    "brand": "GripBot",
+    "price": 2499,
+    "rating": 4.8,
+    "stock": 23,
+    "featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1581093458791-9d42e1c09815?w=400",
+      "https://images.unsplash.com/photo-1581093458791-9d42e1c09815?w=400"
+    ],
+    "shortSpecs": ["Servo controlled", "Parallel jaw", "Aluminum build"],
+    "specs": {
+      "Opening Range": "0-70mm",
+      "Grip Force": "500g",
+      "Material": "Aluminum + ABS",
+      "Servo": "MG90S included",
+      "Weight": "120g",
+      "Mounting": "Standard servo bracket"
+    },
+    "description": "Professional parallel-jaw robotic gripper with smooth servo control. Features aluminum construction with rubber grip pads. Ideal for pick-and-place robots and educational robotic arms."
+  }
+]
